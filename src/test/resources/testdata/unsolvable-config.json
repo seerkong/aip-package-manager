@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "groupId": "org.test",
+      "artifactId": "lib",
+      "availableVersions": ["1.0.0", "2.0.0", "3.0.0"]
+    }
+  ],
+  "dependencies": [
+    {
+      "groupId": "org.test",
+      "artifactId": "lib",
+      "versionConstraint": "[4.0.0,5.0.0)",
+      "optional": false,
+      "dependencies": []
+    }
+  ]
+}

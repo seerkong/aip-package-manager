@@ -1,0 +1,51 @@
+{
+  "packages": [
+    {
+      "groupId": "org.example",
+      "artifactId": "common",
+      "availableVersions": ["1.0.0", "1.5.0", "2.0.0", "2.5.0"]
+    },
+    {
+      "groupId": "org.example",
+      "artifactId": "module-a",
+      "availableVersions": ["1.0.0"]
+    },
+    {
+      "groupId": "org.example",
+      "artifactId": "module-b",
+      "availableVersions": ["1.0.0"]
+    }
+  ],
+  "dependencies": [
+    {
+      "groupId": "org.example",
+      "artifactId": "module-a",
+      "versionConstraint": "1.0.0",
+      "optional": false,
+      "dependencies": [
+        {
+          "groupId": "org.example",
+          "artifactId": "common",
+          "versionConstraint": "[1.0.0,2.0.0)",
+          "optional": false,
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "groupId": "org.example",
+      "artifactId": "module-b",
+      "versionConstraint": "1.0.0",
+      "optional": false,
+      "dependencies": [
+        {
+          "groupId": "org.example",
+          "artifactId": "common",
+          "versionConstraint": "[1.5.0,)",
+          "optional": false,
+          "dependencies": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "packages": [
+    {
+      "groupId": "com.example",
+      "artifactId": "lib-a",
+      "availableVersions": ["1.0.0", "1.1.0", "2.0.0"]
+    },
+    {
+      "groupId": "com.example",
+      "artifactId": "lib-b",
+      "availableVersions": ["1.0.0", "1.5.0"]
+    }
+  ],
+  "dependencies": [
+    {
+      "groupId": "com.example",
+      "artifactId": "lib-a",
+      "versionConstraint": "[1.0.0,2.0.0)",
+      "optional": false,
+      "dependencies": []
+    }
+  ]
+}
